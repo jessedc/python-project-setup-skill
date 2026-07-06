@@ -1,4 +1,4 @@
-# Python Project Setup Claude Skill
+# Python Project Setup Agent Skill
 
 Scaffold a new `uv`-managed Python project that installs as a runnable program, with a five-gate validation pipeline (`ruff format` + `ruff check` + `pytest` + `mypy` + `pyright`).
 
